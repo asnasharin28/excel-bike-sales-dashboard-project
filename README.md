@@ -15,6 +15,11 @@ The dashboard focuses on trends in customer demographics, income, commute distan
 
 ---
 
+## 📥 **Download Dashboard**
+👉 **[Click here to download the Excel Bike Sales Dashboard](https://github.com/asnasharin28/excel-bike-sales-dashboard-project/blob/main/Bike%20Sales%20Dashboard.xlsx)**
+
+---
+
 ## 📁 **Dataset Description**
 
 The dataset includes customer demographics, commute distance, income, and purchase status.
@@ -72,11 +77,6 @@ The dashboard includes multiple slicers for easy filtering and dynamic explorati
 * Commute Distance
 
 
-## 📥 **Download Dashboard**
-
-👉 **[Click here to download the Excel Bike Sales Dashboard](https://github.com/asnasharin28/excel-bike-sales-dashboard-project/blob/main/images/Bike%20Sales%20Dashboard%20Image.png)**
-
----
 
 ## 🔍 **Key Insights**
 
